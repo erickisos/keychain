@@ -22,7 +22,7 @@ dev = [
     "requests-mock>=1.12.1,<2",
     "ruff>=0.17.6",
     "ty>=0.0.1a20",
-    "aws-sam-cli>=1.174.1",
+    "aws-sam-cli>=1.175.0",
 ]
 
 [tool.hatch.build.targets.sdist]
